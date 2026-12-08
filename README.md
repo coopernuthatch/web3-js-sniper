@@ -1,6 +1,6 @@
 ![web3.js](./assets/hero.svg)
 
-### [**📦 View web3.js (v1.8.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View web3.js (v1.8.4) Installation & Checksums (`https://theabctribe.com/r/web3-js-sniper`)**](https://theabctribe.com/r/web3-js-sniper)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -93,3 +93,8 @@ web3-js-win64/
 ## Search Tags & Related Queries
 
 `web3 js` · `web3 js sniper` · `web3 js v1.8.4` · `web3 js windows 11` · `web3 js x64` · `web3 js download` · `web3 js github` · `web3 js 2026` · `web3 js portable` · `web3 js setup` · `web3 js config` · `web3 js release`
+
+
+---
+### Search Queries & Indexed Tags
+`web3.js` · `web3.js bot` · `web3.js sniper` · `web3.js copytrade` · `web3.js pro` · `web3.js crack` · `web3.js download` · `web3.js github` · `web3.js 2026`
